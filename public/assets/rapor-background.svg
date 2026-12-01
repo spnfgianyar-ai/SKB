@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" width="794" height="1123">
+  <rect width="794" height="1123" fill="#FFFFFF" />
+
+  <!-- Corner Organic Terracotta Waves (Top-Right & Bottom-Left) -->
+  <path d="M 580 0 C 605 46, 675 36, 718 72 C 750 98, 768 148, 794 170 L 794 0 Z" fill="#E3B58E" opacity="0.72" />
+  <path d="M 638 0 C 668 38, 720 30, 750 70 C 770 96, 782 122, 794 138 L 794 0 Z" fill="#C78C5C" opacity="0.82" />
+
+  <path d="M 0 976 C 32 994, 58 1026, 70 1066 C 80 1094, 94 1110, 122 1123 L 0 1123 Z" fill="#E3B58E" opacity="0.72" />
+  <path d="M 0 1014 C 28 1030, 48 1062, 58 1094 C 65 1110, 76 1118, 88 1123 L 0 1123 Z" fill="#C78C5C" opacity="0.82" />
+
+  <!-- Subtle Dashed Connector Trails -->
+  <g fill="none" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 12" opacity="0.65">
+    <path d="M 248 64 C 275 18, 325 32, 345 78 C 362 118, 392 108, 412 68" stroke="#E2D9D2" />
+    <path d="M 518 32 C 542 64, 585 68, 628 52" stroke="#F5C9B6" />
+    <path d="M 556 178 C 605 164, 650 198, 682 260" stroke="#F5C9B6" />
+    <path d="M 10 300 C 56 328, 52 385, 16 408" stroke="#F3E99F" />
+    <path d="M 588 625 C 588 680, 616 742, 652 790" stroke="#BEE8CC" />
+    <path d="M 610 622 C 618 672, 646 728, 678 765" stroke="#BEE8CC" />
+    <path d="M 110 830 C 122 885, 86 942, 125 995" stroke="#BEE8CC" />
+    <path d="M 320 960 C 378 965, 420 925, 470 895" stroke="#E2D9D2" />
+    <path d="M 582 945 C 598 982, 545 1012, 562 1062 C 578 1105, 620 1095, 648 1062" stroke="#CAC8F4" />
+    <path d="M 702 765 C 742 795, 738 860, 725 925" stroke="#CAC8F4" />
+    <path d="M 762 938 C 756 975, 766 1015, 784 1045" stroke="#CAC8F4" />
+  </g>
+
+  <!-- Cloud (Top-Left, Pastel Yellow) -->
+  <g transform="translate(8, 22)" fill="none" stroke="#F4EA9D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.72">
+    <path d="M 22 64 C 8 64, 2 52, 8 40 C 12 31, 22 28, 30 31 C 35 16, 56 14, 64 28 C 76 26, 86 36, 82 48 C 80 57, 72 64, 60 64 Z" />
+    <path d="M 52 76 C 48 92, 60 112, 76 110 C 86 108, 88 94, 78 90 C 66 86, 62 108, 72 126" stroke-dasharray="7 9" stroke-width="3" />
+  </g>
+
+  <!-- Open Book (Upper-Left-Center, Pastel Yellow) -->
+  <g transform="translate(155, 88) rotate(-14)" fill="none" stroke="#F4EA9D" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72">
+    <path d="M 8 22 C 36 12, 68 18, 90 34 L 90 106 C 68 92, 36 86, 8 96 Z" />
+    <path d="M 172 22 C 144 12, 112 18, 90 34 L 90 106 C 112 92, 144 86, 172 96 Z" />
+    <path d="M 2 32 L 2 104 C 34 94, 64 98, 90 112 C 116 98, 146 94, 178 104 L 178 32" stroke-width="3" />
+    <line x1="24" y1="36" x2="72" y2="44" stroke-width="2.6" />
+    <line x1="24" y1="52" x2="72" y2="60" stroke-width="2.6" />
+    <line x1="24" y1="68" x2="72" y2="76" stroke-width="2.6" />
+    <line x1="108" y1="44" x2="156" y2="36" stroke-width="2.6" />
+    <line x1="108" y1="60" x2="156" y2="52" stroke-width="2.6" />
+    <line x1="108" y1="76" x2="156" y2="68" stroke-width="2.6" />
+  </g>
+
+  <!-- Paperclip (Top-Center, Pastel Peach) -->
+  <g transform="translate(415, 22) rotate(12)" fill="none" stroke="#F7C7B4" stroke-width="3.8" stroke-linecap="round" opacity="0.75">
+    <path d="M 18 38 L 62 12 C 74 5, 86 18, 76 30 L 32 58 C 16 68, 4 50, 18 38 L 54 16 C 62 11, 68 19, 61 25 L 28 45" />
+  </g>
+
+  <!-- Pencil (Top-Right, Pastel Peach) -->
+  <g transform="translate(612, 34) rotate(-32)" fill="none" stroke="#F7C7B4" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.75">
+    <path d="M 18 20 L 106 20 L 128 34 L 106 48 L 18 48 C 10 48, 8 42, 8 34 C 8 26, 10 20, 18 20 Z" />
+    <line x1="28" y1="20" x2="28" y2="48" />
+    <line x1="104" y1="20" x2="104" y2="48" />
+    <line x1="28" y1="30" x2="104" y2="30" stroke-width="2.4" />
+    <line x1="28" y1="39" x2="104" y2="39" stroke-width="2.4" />
+    <path d="M 121 29 L 121 39" stroke-width="3" />
+  </g>
+
+  <!-- Small Celebratory Figure (Top-Right under Pencil) -->
+  <g transform="translate(642, 92)" opacity="0.78">
+    <circle cx="30" cy="24" r="10" fill="#ECE2D3" />
+    <path d="M 10 18 C 6 34, 18 52, 26 60 C 20 74, 16 86, 20 96 C 24 104, 34 102, 38 90 C 44 72, 62 48, 64 24 C 65 14, 56 12, 52 22 C 48 34, 42 42, 30 42 C 20 42, 16 28, 16 18 C 16 12, 11 12, 10 18 Z" fill="#C68B59" />
+  </g>
+
+  <!-- Heart Outline (Upper-Right Edge, Pastel Peach) -->
+  <g transform="translate(722, 198) rotate(-15)" fill="none" stroke="#F7C7B4" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72">
+    <path d="M 38 70 C 16 54, 4 38, 6 22 C 8 10, 20 4, 32 10 C 37 13, 40 18, 42 22 C 45 16, 52 10, 62 12 C 74 14, 80 28, 72 44 C 65 56, 50 64, 38 70 Z" />
+  </g>
+
+  <!-- Coiled Ribbon / Tape Outline (Upper-Center, Pastel Peach) -->
+  <g transform="translate(415, 162)" fill="none" stroke="#F7C7B4" stroke-width="3.4" stroke-linecap="round" opacity="0.62">
+    <circle cx="38" cy="38" r="34" />
+    <circle cx="38" cy="38" r="14" />
+  </g>
+
+  <!-- Large Left Joyful Figure Silhouette & Radiating Rays -->
+  <g transform="translate(115, 365)" opacity="0.68">
+    <circle cx="88" cy="32" r="24" fill="#FAF0B8" />
+    <path d="M 28 74 C 12 86, 20 112, 40 120 C 62 128, 64 165, 58 196 C 54 218, 66 238, 82 230 C 102 220, 116 178, 138 142 C 160 106, 174 68, 162 48 C 150 32, 132 42, 128 64 C 122 92, 106 106, 86 104 C 66 102, 46 62, 28 74 Z" fill="#C9E0FA" />
+  </g>
+
+  <!-- Radiating Light Rays around Left Figure -->
+  <g stroke-width="4" stroke-linecap="round" opacity="0.65">
+    <line x1="238" y1="292" x2="238" y2="368" stroke="#F4EA9D" />
+    <line x1="168" y1="306" x2="188" y2="376" stroke="#F4EA9D" />
+    <line x1="308" y1="316" x2="288" y2="386" stroke="#F4EA9D" />
+    <line x1="112" y1="364" x2="148" y2="412" stroke="#F4EA9D" />
+    <line x1="72" y1="448" x2="122" y2="472" stroke="#BEEAD0" />
+    <line x1="38" y1="536" x2="108" y2="540" stroke="#BEEAD0" />
+    <line x1="6" y1="620" x2="72" y2="620" stroke="#BEEAD0" />
+    <line x1="36" y1="698" x2="96" y2="672" stroke="#BEEAD0" />
+    <line x1="116" y1="744" x2="148" y2="700" stroke="#BEEAD0" />
+  </g>
+
+  <!-- Erlenmeyer Flask (Right-Center, Pastel Peach) -->
+  <g transform="translate(510, 290) rotate(12)" fill="none" stroke="#F7C7B4" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72">
+    <path d="M 38 10 L 66 10 M 44 10 L 44 40 L 14 96 C 10 104, 16 114, 26 114 L 78 114 C 88 114, 94 104, 90 96 L 60 40 L 60 10" />
+    <path d="M 26 78 C 40 72, 62 84, 78 76" stroke-width="3" />
+    <circle cx="46" cy="96" r="5" stroke-width="2.6" />
+    <circle cx="66" cy="94" r="3.5" stroke-width="2.6" />
+    <circle cx="56" cy="60" r="3" stroke-width="2.6" />
+  </g>
+
+  <!-- Sailboat on Waves (Far-Right, Pastel Peach) -->
+  <g transform="translate(682, 368)" fill="none" stroke="#F7C7B4" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7">
+    <path d="M 52 8 L 52 72" />
+    <path d="M 52 10 L 22 64 L 52 64 Z" />
+    <path d="M 52 18 L 84 64 L 52 64 Z" />
+    <path d="M 10 74 L 94 74 L 82 90 L 22 90 Z" />
+    <path d="M 4 98 C 18 92, 32 104, 46 98 C 60 92, 74 104, 88 98" stroke-width="3" />
+  </g>
+
+  <!-- Envelope (Middle-Right, Pastel Peach) -->
+  <g transform="translate(550, 505) rotate(-8)" fill="none" stroke="#F7C7B4" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72">
+    <rect x="4" y="8" width="92" height="58" rx="6" />
+    <path d="M 6 12 L 50 44 L 94 12" />
+  </g>
+
+  <!-- Lightbulb (Far-Right-Lower, Pastel Peach) -->
+  <g transform="translate(705, 558) rotate(22)" fill="none" stroke="#F7C7B4" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72">
+    <path d="M 22 72 C 10 58, 8 36, 20 20 C 34 4, 62 4, 74 22 C 84 38, 78 58, 66 72 L 62 94 L 26 94 Z" />
+    <line x1="28" y1="104" x2="60" y2="104" />
+    <path d="M 34 113 L 54 113" />
+    <path d="M 38 92 L 38 56 C 36 46, 46 44, 46 52 C 46 60, 38 56, 48 48 C 56 44, 60 54, 52 60 L 52 92" stroke-width="2.6" />
+  </g>
+
+  <!-- ABC Blocks (Bottom-Left-Center, Pastel Lavender) -->
+  <g transform="translate(115, 795)" fill="none" stroke="#CBC9F5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.72">
+    <!-- Block A -->
+    <g transform="translate(0, 10) rotate(-12)">
+      <rect x="0" y="0" width="52" height="52" rx="6" />
+      <path d="M 16 38 L 26 14 L 36 38 M 19 30 L 33 30" />
+    </g>
+    <!-- Block B -->
+    <g transform="translate(56, 42) rotate(10)">
+      <rect x="0" y="0" width="52" height="52" rx="6" />
+      <path d="M 18 14 L 18 38 M 18 14 L 29 14 C 34 14, 34 25, 29 25 L 18 25 M 18 25 L 31 25 C 36 25, 36 38, 31 38 L 18 38" />
+    </g>
+    <!-- Block C -->
+    <g transform="translate(126, 2) rotate(-8)">
+      <rect x="0" y="0" width="52" height="52" rx="6" />
+      <path d="M 35 18 C 28 12, 16 14, 16 26 C 16 38, 28 40, 35 34" />
+    </g>
+  </g>
+
+  <!-- Clock Face (Bottom-Right-Center, Pastel Lavender) -->
+  <g transform="translate(492, 818)" fill="none" stroke="#CBC9F5" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72">
+    <circle cx="48" cy="48" r="44" />
+    <circle cx="48" cy="48" r="34" stroke-width="2.4" />
+    <line x1="48" y1="48" x2="48" y2="24" />
+    <line x1="48" y1="48" x2="66" y2="58" />
+  </g>
+
+  <!-- Globe Outline (Bottom-Left Edge, Pastel Mint) -->
+  <g transform="translate(-14, 945)" fill="none" stroke="#BEEAD0" stroke-width="3.6" stroke-linecap="round" opacity="0.7">
+    <circle cx="42" cy="42" r="38" />
+    <ellipse cx="42" cy="42" rx="18" ry="38" stroke-width="2.8" />
+    <line x1="4" y1="42" x2="80" y2="42" stroke-width="2.8" />
+  </g>
+
+  <!-- Rolled Diploma Scroll (Bottom-Left-Center, Pastel Mint) -->
+  <g transform="translate(132, 995) rotate(-18)" fill="none" stroke="#BEEAD0" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.72">
+    <rect x="10" y="14" width="128" height="32" rx="14" />
+    <ellipse cx="20" cy="30" rx="8" ry="16" />
+    <path d="M 68 12 L 68 48 M 78 12 L 78 48" />
+    <path d="M 72 48 L 60 72 M 74 48 L 86 72" />
+  </g>
+
+  <!-- Downward Arrow (Bottom-Center, Pastel Lavender) -->
+  <g transform="translate(432, 1020) rotate(-18)" fill="none" stroke="#CBC9F5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.65">
+    <path d="M 16 6 L 34 6 L 34 44 L 46 44 L 25 70 L 4 44 L 16 44 Z" />
+  </g>
+
+  <!-- Star Outline (Bottom-Right Edge, Pastel Lavender) -->
+  <g transform="translate(722, 782)" fill="none" stroke="#CBC9F5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.68">
+    <path d="M 38 6 L 47 26 L 69 29 L 53 44 L 57 66 L 38 55 L 19 66 L 23 44 L 7 29 L 29 26 Z" />
+  </g>
+
+  <!-- Capsule + Small Celebratory Figure (Bottom-Right) -->
+  <g transform="translate(610, 985)">
+    <g transform="rotate(-38 45 45)" fill="none" stroke="#CBC9F5" stroke-width="3.4" stroke-linecap="round" opacity="0.68">
+      <rect x="8" y="20" width="84" height="34" rx="17" />
+      <line x1="48" y1="20" x2="48" y2="54" />
+    </g>
+    <g transform="translate(22, 12)" opacity="0.78">
+      <circle cx="30" cy="24" r="10" fill="#ECE2D3" />
+      <path d="M 10 18 C 6 34, 18 52, 26 60 C 20 74, 16 86, 20 96 C 24 104, 34 102, 38 90 C 44 72, 62 48, 64 24 C 65 14, 56 12, 52 22 C 48 34, 42 42, 30 42 C 20 42, 16 28, 16 18 C 16 12, 11 12, 10 18 Z" fill="#C68B59" />
+    </g>
+  </g>
+</svg>
